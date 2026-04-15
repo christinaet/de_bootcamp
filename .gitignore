@@ -1,0 +1,20 @@
+# dbt
+target/
+logs/
+dbt_packages/
+.user.yml
+
+# DuckDB
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Script output
+output/
+
+# OS
+.DS_Store

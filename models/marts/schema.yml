@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: dim_customers
+    description: "Customer dimension for star schema"
+    columns:
+      - name: customer_id
+        tests:
+          - unique
+          - not_null
+
+  - name: fct_daily_sales
+    description: "Daily sales by store - the gold layer"
+    columns:
+      - name: revenue
+        description: "Total revenue for the store on this date"
+      - name: store_id
+        tests:
+          - not_null
+      - name: sale_date
+        tests:
+          - not_null

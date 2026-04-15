@@ -1,0 +1,6 @@
+de_bootcamp:
+  outputs:
+    dev:
+      type: duckdb
+      path: 'course_demo.duckdb'
+  target: dev

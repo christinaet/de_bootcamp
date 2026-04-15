@@ -1,0 +1,40 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned loyalty customers with proper types"
+    columns:
+      - name: customer_id
+        description: "Unique customer identifier"
+        tests:
+          - unique
+          - not_null
+      - name: loyalty_tier
+        description: "Customer tier level"
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Gold', 'Silver', 'Bronze']
+
+  - name: stg_transactions
+    description: "Cleaned transactions with nulls filtered"
+    columns:
+      - name: transaction_id
+        description: "Unique transaction identifier"
+        tests:
+          - unique
+          - not_null
+      - name: transaction_date
+        tests:
+          - not_null
+      - name: payment_method
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['cash', 'credit', 'debit', 'loyalty']
+      - name: customer_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id

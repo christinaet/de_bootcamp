@@ -1,0 +1,16 @@
+customer_id,full_name,email,phone,date_of_birth,zip_code,signup_date,device_id,loyalty_tier
+C001,Maria Gonzalez,maria.g@email.com,555-0101,1988-03-15,63101,2023-01-10,dev_a1b2c3,Gold
+C002,James Chen,jchen@mail.net,555-0102,1975-11-22,63102,2023-02-14,dev_d4e5f6,Silver
+C003,Aisha Patel,,555-0103,1992-07-08,63103,2023-03-01,dev_g7h8i9,Bronze
+C004,Tom O'Brien,tobrien@email.com,,1980-05-30,63101,2023-03-22,dev_j0k1l2,Gold
+C005,Linda Nguyen,lnguyen@webmail.com,555-0105,1995-12-01,63104,2023-04-11,dev_m3n4o5,Silver
+C006,Robert Smith,rsmith@mail.com,555-0106,1968-01-19,63102,2023-05-05,,Bronze
+C007,Fatima Al-Rashid,fatima.r@email.net,555-0107,1990-09-14,63105,2023-05-20,dev_p6q7r8,Gold
+C008,Derek Washington,dwash@mail.com,555-0108,,63101,2023-06-01,dev_s9t0u1,Silver
+C009,Sophie Martin,smartin@email.com,555-0109,1987-04-25,63103,2023-06-15,dev_v2w3x4,Bronze
+C010,Kenji Yamamoto,kyamamoto@mail.net,555-0110,1993-08-10,63104,2023-07-01,dev_y5z6a7,Gold
+C011,Elena Kowalski,elena.k@webmail.com,555-0111,1982-02-28,63102,2023-07-20,dev_b8c9d0,Silver
+C012,Marcus Johnson,,555-0112,1977-06-16,63105,2023-08-03,dev_e1f2g3,Bronze
+C013,Priya Sharma,psharma@email.com,555-0113,1991-10-05,63101,2023-08-18,dev_h4i5j6,Gold
+C014,Chris Taylor,ctaylor@mail.com,555-0114,1985-12-20,,2023-09-01,dev_k7l8m9,Silver
+C015,Anna Johansson,ajohansson@email.net,555-0115,1998-03-30,63103,2023-09-15,dev_n0o1p2,Bronze
